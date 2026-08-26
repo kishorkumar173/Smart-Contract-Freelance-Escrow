@@ -1,0 +1,2 @@
+.help
+npx hardhat run scripts/interact.js --network localhost
